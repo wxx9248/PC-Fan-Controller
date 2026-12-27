@@ -16,9 +16,9 @@
     "uplot": "^1.6.32"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "svelte": "^5.61.1",
-    "vite": "^8.4.4",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "svelte": "^5.63.0",
+    "vite": "^8.4.6",
     "vite-plugin-singlefile": "^2.3.4"
   }
 }
